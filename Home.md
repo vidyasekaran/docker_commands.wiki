@@ -29,3 +29,18 @@ http://${HOST_IP}:5050
 
 Continuous integration with Jenkins and disposable containers
 https://stefanprodan.com/2016/continuous-integration-with-jenkins-and-disposable-containers/
+
+===
+
+pull sonar 
+docker pull sonarqube
+docker run -d --name sonarqube -p 9000:9000 -p 9092:9092 sonarqube
+
+
+run below command in the project and then check 
+mvn sonar:sonar \
+  -Dsonar.host.url=http://0.0.0.0:9000 \
+  -Dsonar.login=6731a5f5de5a1dca6cac93e96ae428f26ed0a1e7
+
+Configure sonar and jenkins 
+https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins
