@@ -48,3 +48,6 @@ mvn sonar:sonar \
 
 Configure sonar and jenkins 
 https://docs.sonarqube.org/display/SCAN/Analyzing+with+SonarQube+Scanner+for+Jenkins
+
+Difference between docker swarm and compose
+https://www.quora.com/Whats-the-difference-between-Docker-Swarm-Docker-Compose-and-Docker-Networks
