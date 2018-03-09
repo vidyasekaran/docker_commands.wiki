@@ -1,7 +1,18 @@
 Welcome to the docker_commands wiki!
 
-Starting jenkins
+1. Starting jenkins
 docker run -p 8080:8080 -p 50000:50000 jenkins
+
+2. To login into jenkins container.
+docker exec -it 3f3e5b4aedcb bash
+
+3. Start the ZooKeeper container
+docker run -d -p 2181:2181 -p 2888:2888 -p 3888:3888 garland/zookeeper
+
+4. Start Mesos Master
+docker run --net="host" -p 5050:5050 -e "MESOS_HOSTNAME=${HOST_IP}" -e "MESOS_IP=${HOST_IP}" -e "MESOS_ZK=zk://${HOST_IP}:2181/mesos" -e "MESOS_PORT=5050" -e "MESOS_LOG_DIR=/var/log/mesos" 
+-e "MESOS_QUORUM=1" -e "MESOS_REGISTRY=in_memory" -e "MESOS_WORK_DIR=/var/lib/mesos" -d garland/mesosphere-docker-mesos-master
+
 
 Continuous integration with Jenkins and disposable containers
 https://stefanprodan.com/2016/continuous-integration-with-jenkins-and-disposable-containers/
