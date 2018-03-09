@@ -1,3 +1,6 @@
+Getting started with docker compose
+https://docs.docker.com/compose/gettingstarted/#step-1-setup
+
 Orchestrate Containers for Development with Docker Compose
 https://blog.codeship.com/orchestrate-containers-for-development-with-docker-compose/
 
