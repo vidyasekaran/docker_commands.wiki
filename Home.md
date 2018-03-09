@@ -1,5 +1,8 @@
 Welcome to the docker_commands wiki!
 
+Docker command reference
+https://docs.docker.com/engine/reference/commandline/container_ls/
+
 1. Starting jenkins
 docker run -p 8080:8080 -p 50000:50000 jenkins
 
