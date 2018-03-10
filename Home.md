@@ -1,5 +1,8 @@
 Welcome to the docker_commands wiki!
 
+IP address of docker machin
+docker-machine ip myvm1 myvm2 (myvm1 and myvm2 are docker machine instances)
+
 Docker command reference
 https://docs.docker.com/engine/reference/commandline/container_ls/
 https://tecadmin.net/remove-docker-images-and-containers/#
