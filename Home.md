@@ -3,6 +3,22 @@ Welcome to the docker_commands wiki!
 Creating docker host using docker machine in AWS
 docker-machine create --amazonec2-access-key AKIAIQVVND2GIQKRNBEA --amazonec2-secret-key oHvW5FExDdRpHloM0vxRG64p83NaNVTGl/8Qw0pI --driver amazonec2 amazonec2-region us-west-2 aws-demo
 
+Docker is up and running!
+To see how to connect your Docker Client to the Docker Engine running on this virtual machine, run: docker-machine env aws-demo
+
+[vidguru@guru aws_play]$ docker-machine env aws-demo
+
+export DOCKER_TLS_VERIFY="1"
+export DOCKER_HOST="tcp://54.218.1.208:2376"
+export DOCKER_CERT_PATH="/home/vidguru/.docker/machine/machines/aws-demo"
+export DOCKER_MACHINE_NAME="aws-demo"
+# Run this command to configure your shell: 
+# eval $(docker-machine env aws-demo)
+
+docker-machine ls
+NAME       ACTIVE   DRIVER      STATE     URL   SWARM   DOCKER   ERRORS
+aws-demo            amazonec2   Timeout 
+
 ===========================
 https://help.bittitan.com/hc/en-us/articles/115008255268-How-do-I-find-my-AWS-Access-Key-and-Secret-Access-Key-
 
