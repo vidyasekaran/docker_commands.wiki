@@ -3,6 +3,25 @@ Welcome to the docker_commands wiki!
 Creating docker host using docker machine in AWS
 docker-machine create --amazonec2-access-key AKIAIQVVND2GIQKRNBEA --amazonec2-secret-key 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 --driver amazonec2 amazonec2-region us-west-2 aws-demo
 
+===========================
+
+How do I find my AWS Access Key and Secret Access Key?​
+Answer:
+
+In order for UserActivation to access your Amazon Web Services (AWS) account automatically, the Access Key and the Secret Access Key are required. The Access Key and the Secret Access Key are not your standard user name and password, but are special tokens that allow our services to communicate with your AWS account by making secure REST or Query protocol requests to the AWS service API.
+
+=====================================
+
+To find your Access Key and Secret Access Key:
+
+    Log in to your AWS Management Console.
+    Click on your user name at the top right of the page.
+    Click on the Security Credentials link from the drop-down menu.
+    Find the Access Credentials section, and copy the latest Access Key ID.
+    Click on the Show link in the same row, and copy the Secret Access Key.
+
+​=============================
+
 IP address of docker machin
 docker-machine ip myvm1 myvm2 (myvm1 and myvm2 are docker machine instances)
 
