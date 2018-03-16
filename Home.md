@@ -1,5 +1,8 @@
 Welcome to the docker_commands wiki!
 
+am learning below from safari learning path 
+LEARNING PATH: Docker: Application Deployment with Docker -- Randall SmithCarol Quadros
+
 Creating docker host using docker machine in AWS
 docker-machine create --amazonec2-access-key AKIAIQVVND2GIQKRNBEA --amazonec2-secret-key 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 --driver amazonec2 amazonec2-region us-west-2 aws-demo
 
